@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>官方动态 - Andy Yanqi Wang</title>
+    <title>Andy Yanqi Wang 官方</title>
     <style>
         :root {
             --bg-card: #13131f;
@@ -153,6 +153,7 @@
             .news-item { padding: 20px; }
         }
     </style>
+    <script src="favicon.js"></script>
 </head>
 <body>
     <div class="container">
@@ -174,7 +175,7 @@
         const zh = lang === 'zh';
 
         document.documentElement.lang = zh ? 'zh-CN' : 'en';
-        document.title = zh ? '官方动态 - Andy Yanqi Wang' : 'Official News - Andy Yanqi Wang';
+        document.title = zh ? 'Andy Yanqi Wang 官方' : 'Andy Yanqi Wang Official';
         document.getElementById('backText').textContent = zh ? '返回主页' : 'Back to Home';
         document.getElementById('label').textContent = zh ? '/ 官方新闻' : '/ Official News';
         document.getElementById('title').textContent = zh ? '全部动态' : 'All Updates';

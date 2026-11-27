@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>公告详情 - Andy Yanqi Wang</title>
+    <title>Andy Yanqi Wang 官方</title>
     <style>
         :root {
             --bg-card: #13131f;
@@ -154,6 +154,7 @@
             .article-card { padding: 24px 20px; }
         }
     </style>
+    <script src="favicon.js"></script>
 </head>
 <body>
     <div class="container">
@@ -184,6 +185,7 @@
                 missing: 'Announcement not found', backList: 'Back to News' };
 
         document.documentElement.lang = zh ? 'zh-CN' : 'en';
+        document.title = zh ? 'Andy Yanqi Wang 官方' : 'Andy Yanqi Wang Official';
         document.getElementById('backText').textContent = T.back;
         document.getElementById('label').textContent = T.label;
 
@@ -199,7 +201,6 @@
                 `${T.missing} · <a href="news.html">${T.backList}</a>`;
         } else {
             const L = m[lang] || m.zh;
-            document.title = L.title + ' - Andy Yanqi Wang';
             document.getElementById('articleDate').textContent = m.date;
             document.getElementById('articleTitle').textContent = L.title;
             document.getElementById('articleBody').innerHTML = L.html;
